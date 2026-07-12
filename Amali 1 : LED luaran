@@ -1,7 +1,7 @@
-KOD SUMBER: Amali 1 (Bahagian B - LED Luaran Papan Roti)
+KOD SUMBER: Amali 1 (LED internal & External)
 /*
- * Amali 1: Pengujian Litar Luaran (Breadboard Blink Test)
- * Objektif: Menguji kefungsian pendawaian luar menggunakan perintang dan LED 5mm
+ * Amali 1: Pengujian Litar LED
+ * Objektif: Menguji kefungsian pemasangan litak elektronik LED dan pengaturcaraan
  */
 
 // ---------------------------------------------------------
