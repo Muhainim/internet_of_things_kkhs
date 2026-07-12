@@ -1,0 +1,31 @@
+KOD SUMBER: Amali 1 (Bahagian B - LED Luaran Papan Roti)
+/*
+ * Amali 1: Pengujian Litar Luaran (Breadboard Blink Test)
+ * Objektif: Menguji kefungsian pendawaian luar menggunakan perintang dan LED 5mm
+ */
+
+// ---------------------------------------------------------
+// TETAPAN PIN KOMPONEN (LED LUARAN)
+// ---------------------------------------------------------
+// 1. Menetapkan pin Digital 2 untuk dihubungkan ke LED luaran pada Breadboard
+const int ledPin = 2; 
+
+void setup() {
+  // 2. Mengisytiharkan pin D2 sebagai output
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  // ---------------------------------------------------------
+  // KAWALAN LOGIK LED (KELIPAN / BLINKING)
+  // ---------------------------------------------------------
+  
+  // 3. Menghidupkan LED luaran (Arus mengalir)
+  digitalWrite(ledPin, HIGH);  
+  delay(1000); // Lengah masa selama 1 saat
+  
+  // 4. Mematikan LED luaran (Arus dihentikan)
+  digitalWrite(ledPin, LOW);   
+  delay(1000); // Lengah masa selama 1 saat
+}
+
